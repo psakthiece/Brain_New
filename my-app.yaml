@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: ayeshadockerhub/my-brain-app-image:v1
+        image: psakthiece/my-brain-app-image:v1
         imagePullPolicy: Always
         ports:
         - containerPort: 80
